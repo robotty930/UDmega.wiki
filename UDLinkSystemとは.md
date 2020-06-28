@@ -19,3 +19,11 @@
 ![koukan](https://user-images.githubusercontent.com/67456219/85952369-d1452980-b9a3-11ea-9939-1d3ec64dfb91.png)  
 　また、サーボモーターにアダプタを取り付けることで骨格のジョイントを規格化するだけでなく、微妙にサイズが異なるサーボモーターと交換することができるようになります(限界はあると思いますが)。1つの骨格で使用できるサーボモーターの選択肢が増えれば応用範囲もそれだけ広げられ、結果的に部品の流用を容易にすることに繋がると思います。  
 ![changeServo](https://user-images.githubusercontent.com/67456219/85952481-9a234800-b9a4-11ea-9340-665fe8e5779f.png)  
+## ソフト
+### InspireMovement
+　モーション作成ソフト「InspireMovement」はコマ撮り動画の様にステップごとにUDLinkSystemシリーズのロボットの関節の角度や動作時間を[この動画の様に](https://youtu.be/BYhp8xs4z3U)GUI上で編集し、[このようなモーションをつくることができます](https://youtu.be/kvgwzMp9n3E)。  
+![step](https://user-images.githubusercontent.com/67456219/85953055-b6c17f00-b9a8-11ea-8c24-265422593a50.png)   
+　作成されたモーションデータはロボットに取り付けられているmicroSDカードに保存されるようになっているので電源を落としてもリセットされることはありません。
+### ロボット側のプログラム
+　現在はInspireMovementに対応したプログラムはArduino mega向けのみしか存在しませんが、他のマイコンボードにも対応していきたいと思っています。  
+    ・[UDmega](https://github.com/robotty930/UDmega)(Arduino mega向け)
